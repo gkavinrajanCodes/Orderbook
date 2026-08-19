@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/orderbook_bench.dir/bench_main.cpp.o -o orderbook_bench  ../liborderbook_v2.a ../_deps/benchmark-build/src/libbenchmark.a -lpthread -lrt 

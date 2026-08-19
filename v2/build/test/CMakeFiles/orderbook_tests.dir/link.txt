@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/orderbook_tests.dir/test_orderbook.cpp.o -o orderbook_tests  ../liborderbook_v2.a ../lib/libgtest_main.a -lpthread ../lib/libgtest.a 
