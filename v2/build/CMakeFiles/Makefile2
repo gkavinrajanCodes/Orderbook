@@ -64,6 +64,9 @@ CMAKE_BINARY_DIR = /home/gkr/Orderbook/v2/build
 
 # The main recursive "all" target.
 all: CMakeFiles/orderbook_v2.dir/all
+all: CMakeFiles/binance_feed.dir/all
+all: _deps/simdjson-build/all
+all: _deps/zstd-build/all
 all: _deps/googletest-build/all
 all: _deps/benchmark-build/all
 all: test/all
@@ -71,6 +74,8 @@ all: bench/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
+preinstall: _deps/simdjson-build/preinstall
+preinstall: _deps/zstd-build/preinstall
 preinstall: _deps/googletest-build/preinstall
 preinstall: _deps/benchmark-build/preinstall
 preinstall: test/preinstall
@@ -79,6 +84,9 @@ preinstall: bench/preinstall
 
 # The main recursive "clean" target.
 clean: CMakeFiles/orderbook_v2.dir/clean
+clean: CMakeFiles/binance_feed.dir/clean
+clean: _deps/simdjson-build/clean
+clean: _deps/zstd-build/clean
 clean: _deps/googletest-build/clean
 clean: _deps/benchmark-build/clean
 clean: test/clean
@@ -169,6 +177,53 @@ _deps/googletest-build/googletest/clean: _deps/googletest-build/googletest/CMake
 .PHONY : _deps/googletest-build/googletest/clean
 
 #=============================================================================
+# Directory level rules for directory _deps/simdjson-build
+
+# Recursive "all" directory target.
+_deps/simdjson-build/all: _deps/simdjson-build/CMakeFiles/simdjson.dir/all
+.PHONY : _deps/simdjson-build/all
+
+# Recursive "preinstall" directory target.
+_deps/simdjson-build/preinstall:
+.PHONY : _deps/simdjson-build/preinstall
+
+# Recursive "clean" directory target.
+_deps/simdjson-build/clean: _deps/simdjson-build/CMakeFiles/simdjson.dir/clean
+.PHONY : _deps/simdjson-build/clean
+
+#=============================================================================
+# Directory level rules for directory _deps/zstd-build
+
+# Recursive "all" directory target.
+_deps/zstd-build/all: _deps/zstd-build/lib/all
+.PHONY : _deps/zstd-build/all
+
+# Recursive "preinstall" directory target.
+_deps/zstd-build/preinstall: _deps/zstd-build/lib/preinstall
+.PHONY : _deps/zstd-build/preinstall
+
+# Recursive "clean" directory target.
+_deps/zstd-build/clean: _deps/zstd-build/CMakeFiles/clean-all.dir/clean
+_deps/zstd-build/clean: _deps/zstd-build/lib/clean
+.PHONY : _deps/zstd-build/clean
+
+#=============================================================================
+# Directory level rules for directory _deps/zstd-build/lib
+
+# Recursive "all" directory target.
+_deps/zstd-build/lib/all: _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/all
+.PHONY : _deps/zstd-build/lib/all
+
+# Recursive "preinstall" directory target.
+_deps/zstd-build/lib/preinstall:
+.PHONY : _deps/zstd-build/lib/preinstall
+
+# Recursive "clean" directory target.
+_deps/zstd-build/lib/clean: _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/clean
+_deps/zstd-build/lib/clean: _deps/zstd-build/lib/CMakeFiles/uninstall.dir/clean
+.PHONY : _deps/zstd-build/lib/clean
+
+#=============================================================================
 # Directory level rules for directory bench
 
 # Recursive "all" directory target.
@@ -205,7 +260,7 @@ test/clean: test/CMakeFiles/orderbook_tests.dir/clean
 CMakeFiles/orderbook_v2.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/orderbook_v2.dir/build.make CMakeFiles/orderbook_v2.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/orderbook_v2.dir/build.make CMakeFiles/orderbook_v2.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=35,36 "Built target orderbook_v2"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=77,78 "Built target orderbook_v2"
 .PHONY : CMakeFiles/orderbook_v2.dir/all
 
 # Build rule for subdir invocation for target.
@@ -225,13 +280,145 @@ CMakeFiles/orderbook_v2.dir/clean:
 .PHONY : CMakeFiles/orderbook_v2.dir/clean
 
 #=============================================================================
+# Target rules for target CMakeFiles/binance_feed.dir
+
+# All Build rule for target.
+CMakeFiles/binance_feed.dir/all: CMakeFiles/orderbook_v2.dir/all
+CMakeFiles/binance_feed.dir/all: _deps/simdjson-build/CMakeFiles/simdjson.dir/all
+CMakeFiles/binance_feed.dir/all: _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=23,24,25,26 "Built target binance_feed"
+.PHONY : CMakeFiles/binance_feed.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/binance_feed.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/gkr/Orderbook/v2/build/CMakeFiles 46
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/binance_feed.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/gkr/Orderbook/v2/build/CMakeFiles 0
+.PHONY : CMakeFiles/binance_feed.dir/rule
+
+# Convenience name for target.
+binance_feed: CMakeFiles/binance_feed.dir/rule
+.PHONY : binance_feed
+
+# clean rule for target.
+CMakeFiles/binance_feed.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/clean
+.PHONY : CMakeFiles/binance_feed.dir/clean
+
+#=============================================================================
+# Target rules for target _deps/simdjson-build/CMakeFiles/simdjson.dir
+
+# All Build rule for target.
+_deps/simdjson-build/CMakeFiles/simdjson.dir/all:
+	$(MAKE) $(MAKESILENT) -f _deps/simdjson-build/CMakeFiles/simdjson.dir/build.make _deps/simdjson-build/CMakeFiles/simdjson.dir/depend
+	$(MAKE) $(MAKESILENT) -f _deps/simdjson-build/CMakeFiles/simdjson.dir/build.make _deps/simdjson-build/CMakeFiles/simdjson.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=79,80 "Built target simdjson"
+.PHONY : _deps/simdjson-build/CMakeFiles/simdjson.dir/all
+
+# Build rule for subdir invocation for target.
+_deps/simdjson-build/CMakeFiles/simdjson.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/gkr/Orderbook/v2/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/simdjson-build/CMakeFiles/simdjson.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/gkr/Orderbook/v2/build/CMakeFiles 0
+.PHONY : _deps/simdjson-build/CMakeFiles/simdjson.dir/rule
+
+# Convenience name for target.
+simdjson: _deps/simdjson-build/CMakeFiles/simdjson.dir/rule
+.PHONY : simdjson
+
+# clean rule for target.
+_deps/simdjson-build/CMakeFiles/simdjson.dir/clean:
+	$(MAKE) $(MAKESILENT) -f _deps/simdjson-build/CMakeFiles/simdjson.dir/build.make _deps/simdjson-build/CMakeFiles/simdjson.dir/clean
+.PHONY : _deps/simdjson-build/CMakeFiles/simdjson.dir/clean
+
+#=============================================================================
+# Target rules for target _deps/zstd-build/CMakeFiles/clean-all.dir
+
+# All Build rule for target.
+_deps/zstd-build/CMakeFiles/clean-all.dir/all:
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/CMakeFiles/clean-all.dir/build.make _deps/zstd-build/CMakeFiles/clean-all.dir/depend
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/CMakeFiles/clean-all.dir/build.make _deps/zstd-build/CMakeFiles/clean-all.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num= "Built target clean-all"
+.PHONY : _deps/zstd-build/CMakeFiles/clean-all.dir/all
+
+# Build rule for subdir invocation for target.
+_deps/zstd-build/CMakeFiles/clean-all.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/gkr/Orderbook/v2/build/CMakeFiles 0
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/zstd-build/CMakeFiles/clean-all.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/gkr/Orderbook/v2/build/CMakeFiles 0
+.PHONY : _deps/zstd-build/CMakeFiles/clean-all.dir/rule
+
+# Convenience name for target.
+clean-all: _deps/zstd-build/CMakeFiles/clean-all.dir/rule
+.PHONY : clean-all
+
+# clean rule for target.
+_deps/zstd-build/CMakeFiles/clean-all.dir/clean:
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/CMakeFiles/clean-all.dir/build.make _deps/zstd-build/CMakeFiles/clean-all.dir/clean
+.PHONY : _deps/zstd-build/CMakeFiles/clean-all.dir/clean
+
+#=============================================================================
+# Target rules for target _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir
+
+# All Build rule for target.
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/all:
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/build.make _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/depend
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/build.make _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72 "Built target libzstd_static"
+.PHONY : _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/all
+
+# Build rule for subdir invocation for target.
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/gkr/Orderbook/v2/build/CMakeFiles 38
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/gkr/Orderbook/v2/build/CMakeFiles 0
+.PHONY : _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/rule
+
+# Convenience name for target.
+libzstd_static: _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/rule
+.PHONY : libzstd_static
+
+# clean rule for target.
+_deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/clean:
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/build.make _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/clean
+.PHONY : _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/clean
+
+#=============================================================================
+# Target rules for target _deps/zstd-build/lib/CMakeFiles/uninstall.dir
+
+# All Build rule for target.
+_deps/zstd-build/lib/CMakeFiles/uninstall.dir/all:
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/lib/CMakeFiles/uninstall.dir/build.make _deps/zstd-build/lib/CMakeFiles/uninstall.dir/depend
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/lib/CMakeFiles/uninstall.dir/build.make _deps/zstd-build/lib/CMakeFiles/uninstall.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num= "Built target uninstall"
+.PHONY : _deps/zstd-build/lib/CMakeFiles/uninstall.dir/all
+
+# Build rule for subdir invocation for target.
+_deps/zstd-build/lib/CMakeFiles/uninstall.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/gkr/Orderbook/v2/build/CMakeFiles 0
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 _deps/zstd-build/lib/CMakeFiles/uninstall.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/gkr/Orderbook/v2/build/CMakeFiles 0
+.PHONY : _deps/zstd-build/lib/CMakeFiles/uninstall.dir/rule
+
+# Convenience name for target.
+uninstall: _deps/zstd-build/lib/CMakeFiles/uninstall.dir/rule
+.PHONY : uninstall
+
+# clean rule for target.
+_deps/zstd-build/lib/CMakeFiles/uninstall.dir/clean:
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/lib/CMakeFiles/uninstall.dir/build.make _deps/zstd-build/lib/CMakeFiles/uninstall.dir/clean
+.PHONY : _deps/zstd-build/lib/CMakeFiles/uninstall.dir/clean
+
+#=============================================================================
 # Target rules for target _deps/googletest-build/googlemock/CMakeFiles/gmock.dir
 
 # All Build rule for target.
 _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=23,24 "Built target gmock"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=27,28 "Built target gmock"
 .PHONY : _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/all
 
 # Build rule for subdir invocation for target.
@@ -258,7 +445,7 @@ _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/all: _deps/googletes
 _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/build.make _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=25,26 "Built target gmock_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=29,30 "Built target gmock_main"
 .PHONY : _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/all
 
 # Build rule for subdir invocation for target.
@@ -284,7 +471,7 @@ _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/clean:
 _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all:
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=27,28 "Built target gtest"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=31,32 "Built target gtest"
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 
 # Build rule for subdir invocation for target.
@@ -310,7 +497,7 @@ _deps/googletest-build/googletest/CMakeFiles/gtest.dir/clean:
 _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest.dir/all
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/depend
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=29,30 "Built target gtest_main"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=33,34 "Built target gtest_main"
 .PHONY : _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
 
 # Build rule for subdir invocation for target.
@@ -390,7 +577,7 @@ test/CMakeFiles/orderbook_tests.dir/all: _deps/googletest-build/googletest/CMake
 test/CMakeFiles/orderbook_tests.dir/all: _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/all
 	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/orderbook_tests.dir/build.make test/CMakeFiles/orderbook_tests.dir/depend
 	$(MAKE) $(MAKESILENT) -f test/CMakeFiles/orderbook_tests.dir/build.make test/CMakeFiles/orderbook_tests.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=33,34 "Built target orderbook_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=75,76 "Built target orderbook_tests"
 .PHONY : test/CMakeFiles/orderbook_tests.dir/all
 
 # Build rule for subdir invocation for target.
@@ -417,7 +604,7 @@ bench/CMakeFiles/orderbook_bench.dir/all: CMakeFiles/orderbook_v2.dir/all
 bench/CMakeFiles/orderbook_bench.dir/all: _deps/benchmark-build/src/CMakeFiles/benchmark.dir/all
 	$(MAKE) $(MAKESILENT) -f bench/CMakeFiles/orderbook_bench.dir/build.make bench/CMakeFiles/orderbook_bench.dir/depend
 	$(MAKE) $(MAKESILENT) -f bench/CMakeFiles/orderbook_bench.dir/build.make bench/CMakeFiles/orderbook_bench.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=31,32 "Built target orderbook_bench"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/gkr/Orderbook/v2/build/CMakeFiles --progress-num=73,74 "Built target orderbook_bench"
 .PHONY : bench/CMakeFiles/orderbook_bench.dir/all
 
 # Build rule for subdir invocation for target.

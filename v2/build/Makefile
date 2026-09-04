@@ -87,7 +87,7 @@ rebuild_cache/fast: rebuild_cache
 
 # Special rule for the target list_install_components
 list_install_components:
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Available install components are: \"Unspecified\" \"gmock\" \"gtest\""
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --cyan "Available install components are: \"Unspecified\" \"gmock\" \"gtest\" \"simdjson_Development\""
 .PHONY : list_install_components
 
 # Special rule for the target list_install_components
@@ -173,6 +173,71 @@ orderbook_v2: cmake_check_build_system
 orderbook_v2/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/orderbook_v2.dir/build.make CMakeFiles/orderbook_v2.dir/build
 .PHONY : orderbook_v2/fast
+
+#=============================================================================
+# Target rules for targets named binance_feed
+
+# Build rule for target.
+binance_feed: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 binance_feed
+.PHONY : binance_feed
+
+# fast build rule for target.
+binance_feed/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/build
+.PHONY : binance_feed/fast
+
+#=============================================================================
+# Target rules for targets named simdjson
+
+# Build rule for target.
+simdjson: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 simdjson
+.PHONY : simdjson
+
+# fast build rule for target.
+simdjson/fast:
+	$(MAKE) $(MAKESILENT) -f _deps/simdjson-build/CMakeFiles/simdjson.dir/build.make _deps/simdjson-build/CMakeFiles/simdjson.dir/build
+.PHONY : simdjson/fast
+
+#=============================================================================
+# Target rules for targets named clean-all
+
+# Build rule for target.
+clean-all: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 clean-all
+.PHONY : clean-all
+
+# fast build rule for target.
+clean-all/fast:
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/CMakeFiles/clean-all.dir/build.make _deps/zstd-build/CMakeFiles/clean-all.dir/build
+.PHONY : clean-all/fast
+
+#=============================================================================
+# Target rules for targets named libzstd_static
+
+# Build rule for target.
+libzstd_static: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 libzstd_static
+.PHONY : libzstd_static
+
+# fast build rule for target.
+libzstd_static/fast:
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/build.make _deps/zstd-build/lib/CMakeFiles/libzstd_static.dir/build
+.PHONY : libzstd_static/fast
+
+#=============================================================================
+# Target rules for targets named uninstall
+
+# Build rule for target.
+uninstall: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 uninstall
+.PHONY : uninstall
+
+# fast build rule for target.
+uninstall/fast:
+	$(MAKE) $(MAKESILENT) -f _deps/zstd-build/lib/CMakeFiles/uninstall.dir/build.make _deps/zstd-build/lib/CMakeFiles/uninstall.dir/build
+.PHONY : uninstall/fast
 
 #=============================================================================
 # Target rules for targets named gmock
@@ -278,6 +343,78 @@ orderbook_bench/fast:
 	$(MAKE) $(MAKESILENT) -f bench/CMakeFiles/orderbook_bench.dir/build.make bench/CMakeFiles/orderbook_bench.dir/build
 .PHONY : orderbook_bench/fast
 
+core/BinanceFeed.o: core/BinanceFeed.cpp.o
+.PHONY : core/BinanceFeed.o
+
+# target to build an object file
+core/BinanceFeed.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/core/BinanceFeed.cpp.o
+.PHONY : core/BinanceFeed.cpp.o
+
+core/BinanceFeed.i: core/BinanceFeed.cpp.i
+.PHONY : core/BinanceFeed.i
+
+# target to preprocess a source file
+core/BinanceFeed.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/core/BinanceFeed.cpp.i
+.PHONY : core/BinanceFeed.cpp.i
+
+core/BinanceFeed.s: core/BinanceFeed.cpp.s
+.PHONY : core/BinanceFeed.s
+
+# target to generate assembly for a file
+core/BinanceFeed.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/core/BinanceFeed.cpp.s
+.PHONY : core/BinanceFeed.cpp.s
+
+core/BinanceMain.o: core/BinanceMain.cpp.o
+.PHONY : core/BinanceMain.o
+
+# target to build an object file
+core/BinanceMain.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/core/BinanceMain.cpp.o
+.PHONY : core/BinanceMain.cpp.o
+
+core/BinanceMain.i: core/BinanceMain.cpp.i
+.PHONY : core/BinanceMain.i
+
+# target to preprocess a source file
+core/BinanceMain.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/core/BinanceMain.cpp.i
+.PHONY : core/BinanceMain.cpp.i
+
+core/BinanceMain.s: core/BinanceMain.cpp.s
+.PHONY : core/BinanceMain.s
+
+# target to generate assembly for a file
+core/BinanceMain.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/core/BinanceMain.cpp.s
+.PHONY : core/BinanceMain.cpp.s
+
+core/DataRecorder.o: core/DataRecorder.cpp.o
+.PHONY : core/DataRecorder.o
+
+# target to build an object file
+core/DataRecorder.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/core/DataRecorder.cpp.o
+.PHONY : core/DataRecorder.cpp.o
+
+core/DataRecorder.i: core/DataRecorder.cpp.i
+.PHONY : core/DataRecorder.i
+
+# target to preprocess a source file
+core/DataRecorder.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/core/DataRecorder.cpp.i
+.PHONY : core/DataRecorder.cpp.i
+
+core/DataRecorder.s: core/DataRecorder.cpp.s
+.PHONY : core/DataRecorder.s
+
+# target to generate assembly for a file
+core/DataRecorder.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/binance_feed.dir/build.make CMakeFiles/binance_feed.dir/core/DataRecorder.cpp.s
+.PHONY : core/DataRecorder.cpp.s
+
 core/Orderbook.o: core/Orderbook.cpp.o
 .PHONY : core/Orderbook.o
 
@@ -314,15 +451,29 @@ help:
 	@echo "... install/strip"
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
+	@echo "... clean-all"
+	@echo "... uninstall"
 	@echo "... benchmark"
 	@echo "... benchmark_main"
+	@echo "... binance_feed"
 	@echo "... gmock"
 	@echo "... gmock_main"
 	@echo "... gtest"
 	@echo "... gtest_main"
+	@echo "... libzstd_static"
 	@echo "... orderbook_bench"
 	@echo "... orderbook_tests"
 	@echo "... orderbook_v2"
+	@echo "... simdjson"
+	@echo "... core/BinanceFeed.o"
+	@echo "... core/BinanceFeed.i"
+	@echo "... core/BinanceFeed.s"
+	@echo "... core/BinanceMain.o"
+	@echo "... core/BinanceMain.i"
+	@echo "... core/BinanceMain.s"
+	@echo "... core/DataRecorder.o"
+	@echo "... core/DataRecorder.i"
+	@echo "... core/DataRecorder.s"
 	@echo "... core/Orderbook.o"
 	@echo "... core/Orderbook.i"
 	@echo "... core/Orderbook.s"

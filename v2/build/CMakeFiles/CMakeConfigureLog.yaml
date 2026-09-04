@@ -1370,3 +1370,739 @@ events:
       stdout: |
       exitCode: 0
 ...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "build/_deps/simdjson-src/cmake/developer-options.cmake:232 (check_symbol_exists)"
+      - "build/_deps/simdjson-src/CMakeLists.txt:57 (include)"
+    checks:
+      - "Looking for fork"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-6ypVee"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-6ypVee"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_POSIX_FORK"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-6ypVee'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_31159/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_31159.dir/build.make CMakeFiles/cmTC_31159.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-6ypVee'
+        Building C object CMakeFiles/cmTC_31159.dir/CheckSymbolExists.c.o
+        /usr/bin/cc    -o CMakeFiles/cmTC_31159.dir/CheckSymbolExists.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-6ypVee/CheckSymbolExists.c
+        Linking C executable cmTC_31159
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_31159.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_31159.dir/CheckSymbolExists.c.o -o cmTC_31159 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-6ypVee'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:140 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/CheckSymbolExists.cmake:66 (__CHECK_SYMBOL_EXISTS_IMPL)"
+      - "build/_deps/simdjson-src/cmake/developer-options.cmake:233 (check_symbol_exists)"
+      - "build/_deps/simdjson-src/CMakeLists.txt:57 (include)"
+    checks:
+      - "Looking for wait"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-AkRfbt"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-AkRfbt"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "HAVE_POSIX_WAIT"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-AkRfbt'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_010df/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_010df.dir/build.make CMakeFiles/cmTC_010df.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-AkRfbt'
+        Building C object CMakeFiles/cmTC_010df.dir/CheckSymbolExists.c.o
+        /usr/bin/cc    -o CMakeFiles/cmTC_010df.dir/CheckSymbolExists.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-AkRfbt/CheckSymbolExists.c
+        Linking C executable cmTC_010df
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_010df.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_010df.dir/CheckSymbolExists.c.o -o cmTC_010df 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-AkRfbt'
+        
+      exitCode: 0
+...
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineCompilerId.cmake:1131 (message)"
+      - "/usr/share/cmake-3.28/Modules/CMakeDetermineASMCompiler.cmake:131 (CMAKE_DETERMINE_COMPILER_ID_VENDOR)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:46 (project)"
+    message: |
+      Checking whether the ASM compiler is GNU using "--version" matched "(GNU assembler)|(GCC)|(Free Software Foundation)":
+      cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+      Copyright (C) 2023 Free Software Foundation, Inc.
+      This is free software; see the source for copying conditions.  There is NO
+      warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+      
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:65 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_WALL"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4Pj3tI"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4Pj3tI"
+    cmakeVariables:
+      CMAKE_C_FLAGS: ""
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "C_FLAG_WALL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4Pj3tI'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ac595/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ac595.dir/build.make CMakeFiles/cmTC_ac595.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4Pj3tI'
+        Building C object CMakeFiles/cmTC_ac595.dir/src.c.o
+        /usr/bin/cc -DC_FLAG_WALL  -Wall -o CMakeFiles/cmTC_ac595.dir/src.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4Pj3tI/src.c
+        Linking C executable cmTC_ac595
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ac595.dir/link.txt --verbose=1
+        /usr/bin/cc CMakeFiles/cmTC_ac595.dir/src.c.o -o cmTC_ac595 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4Pj3tI'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:26 (CHECK_CXX_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:65 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test CXX_FLAG_WALL"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-zBAdcR"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-zBAdcR"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "CXX_FLAG_WALL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-zBAdcR'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d78f7/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_d78f7.dir/build.make CMakeFiles/cmTC_d78f7.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-zBAdcR'
+        Building CXX object CMakeFiles/cmTC_d78f7.dir/src.cxx.o
+        /usr/bin/c++ -DCXX_FLAG_WALL  -std=c++20   -Wall -o CMakeFiles/cmTC_d78f7.dir/src.cxx.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-zBAdcR/src.cxx
+        Linking CXX executable cmTC_d78f7
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d78f7.dir/link.txt --verbose=1
+        /usr/bin/c++ CMakeFiles/cmTC_d78f7.dir/src.cxx.o -o cmTC_d78f7 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-zBAdcR'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:67 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_WEXTRA"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-3Qo4tt"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-3Qo4tt"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "C_FLAG_WEXTRA"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-3Qo4tt'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1a9f6/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1a9f6.dir/build.make CMakeFiles/cmTC_1a9f6.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-3Qo4tt'
+        Building C object CMakeFiles/cmTC_1a9f6.dir/src.c.o
+        /usr/bin/cc -DC_FLAG_WEXTRA  -Wall    -Wextra -o CMakeFiles/cmTC_1a9f6.dir/src.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-3Qo4tt/src.c
+        Linking C executable cmTC_1a9f6
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1a9f6.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall  CMakeFiles/cmTC_1a9f6.dir/src.c.o -o cmTC_1a9f6 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-3Qo4tt'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:26 (CHECK_CXX_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:67 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test CXX_FLAG_WEXTRA"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ClHs7H"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ClHs7H"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "CXX_FLAG_WEXTRA"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ClHs7H'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1b7db/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_1b7db.dir/build.make CMakeFiles/cmTC_1b7db.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ClHs7H'
+        Building CXX object CMakeFiles/cmTC_1b7db.dir/src.cxx.o
+        /usr/bin/c++ -DCXX_FLAG_WEXTRA  -Wall  -std=c++20   -Wextra -o CMakeFiles/cmTC_1b7db.dir/src.cxx.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ClHs7H/src.cxx
+        Linking CXX executable cmTC_1b7db
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1b7db.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall  CMakeFiles/cmTC_1b7db.dir/src.cxx.o -o cmTC_1b7db 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ClHs7H'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:68 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_WUNDEF"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-NzcXVt"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-NzcXVt"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Wextra"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "C_FLAG_WUNDEF"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-NzcXVt'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_3539e/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_3539e.dir/build.make CMakeFiles/cmTC_3539e.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-NzcXVt'
+        Building C object CMakeFiles/cmTC_3539e.dir/src.c.o
+        /usr/bin/cc -DC_FLAG_WUNDEF  -Wall -Wextra    -Wundef -o CMakeFiles/cmTC_3539e.dir/src.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-NzcXVt/src.c
+        Linking C executable cmTC_3539e
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_3539e.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Wextra  CMakeFiles/cmTC_3539e.dir/src.c.o -o cmTC_3539e 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-NzcXVt'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:26 (CHECK_CXX_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:68 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test CXX_FLAG_WUNDEF"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ASBWpd"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ASBWpd"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "CXX_FLAG_WUNDEF"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ASBWpd'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f28b2/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f28b2.dir/build.make CMakeFiles/cmTC_f28b2.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ASBWpd'
+        Building CXX object CMakeFiles/cmTC_f28b2.dir/src.cxx.o
+        /usr/bin/c++ -DCXX_FLAG_WUNDEF  -Wall -Wextra  -std=c++20   -Wundef -o CMakeFiles/cmTC_f28b2.dir/src.cxx.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ASBWpd/src.cxx
+        Linking CXX executable cmTC_f28b2
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f28b2.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra  CMakeFiles/cmTC_f28b2.dir/src.cxx.o -o cmTC_f28b2 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-ASBWpd'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:69 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_WSHADOW"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-hZMhF2"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-hZMhF2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Wextra -Wundef"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "C_FLAG_WSHADOW"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-hZMhF2'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_226b5/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_226b5.dir/build.make CMakeFiles/cmTC_226b5.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-hZMhF2'
+        Building C object CMakeFiles/cmTC_226b5.dir/src.c.o
+        /usr/bin/cc -DC_FLAG_WSHADOW  -Wall -Wextra -Wundef    -Wshadow -o CMakeFiles/cmTC_226b5.dir/src.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-hZMhF2/src.c
+        Linking C executable cmTC_226b5
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_226b5.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Wextra -Wundef  CMakeFiles/cmTC_226b5.dir/src.c.o -o cmTC_226b5 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-hZMhF2'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:26 (CHECK_CXX_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:69 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test CXX_FLAG_WSHADOW"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-oKYhWg"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-oKYhWg"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Wundef"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "CXX_FLAG_WSHADOW"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-oKYhWg'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_8fadc/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_8fadc.dir/build.make CMakeFiles/cmTC_8fadc.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-oKYhWg'
+        Building CXX object CMakeFiles/cmTC_8fadc.dir/src.cxx.o
+        /usr/bin/c++ -DCXX_FLAG_WSHADOW  -Wall -Wextra -Wundef  -std=c++20   -Wshadow -o CMakeFiles/cmTC_8fadc.dir/src.cxx.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-oKYhWg/src.cxx
+        Linking CXX executable cmTC_8fadc
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_8fadc.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Wundef  CMakeFiles/cmTC_8fadc.dir/src.cxx.o -o cmTC_8fadc 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-oKYhWg'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:70 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_WCAST_ALIGN"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4sjuzZ"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4sjuzZ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Wextra -Wundef -Wshadow"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "C_FLAG_WCAST_ALIGN"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4sjuzZ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_72bd9/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_72bd9.dir/build.make CMakeFiles/cmTC_72bd9.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4sjuzZ'
+        Building C object CMakeFiles/cmTC_72bd9.dir/src.c.o
+        /usr/bin/cc -DC_FLAG_WCAST_ALIGN  -Wall -Wextra -Wundef -Wshadow    -Wcast-align -o CMakeFiles/cmTC_72bd9.dir/src.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4sjuzZ/src.c
+        Linking C executable cmTC_72bd9
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_72bd9.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Wextra -Wundef -Wshadow  CMakeFiles/cmTC_72bd9.dir/src.c.o -o cmTC_72bd9 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-4sjuzZ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:26 (CHECK_CXX_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:70 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test CXX_FLAG_WCAST_ALIGN"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-qfDjr5"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-qfDjr5"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Wundef -Wshadow"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "CXX_FLAG_WCAST_ALIGN"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-qfDjr5'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5721c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_5721c.dir/build.make CMakeFiles/cmTC_5721c.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-qfDjr5'
+        Building CXX object CMakeFiles/cmTC_5721c.dir/src.cxx.o
+        /usr/bin/c++ -DCXX_FLAG_WCAST_ALIGN  -Wall -Wextra -Wundef -Wshadow  -std=c++20   -Wcast-align -o CMakeFiles/cmTC_5721c.dir/src.cxx.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-qfDjr5/src.cxx
+        Linking CXX executable cmTC_5721c
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5721c.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Wundef -Wshadow  CMakeFiles/cmTC_5721c.dir/src.cxx.o -o cmTC_5721c 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-qfDjr5'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:71 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_WCAST_QUAL"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-5OOEcf"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-5OOEcf"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Wextra -Wundef -Wshadow -Wcast-align"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "C_FLAG_WCAST_QUAL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-5OOEcf'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c684c/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_c684c.dir/build.make CMakeFiles/cmTC_c684c.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-5OOEcf'
+        Building C object CMakeFiles/cmTC_c684c.dir/src.c.o
+        /usr/bin/cc -DC_FLAG_WCAST_QUAL  -Wall -Wextra -Wundef -Wshadow -Wcast-align    -Wcast-qual -o CMakeFiles/cmTC_c684c.dir/src.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-5OOEcf/src.c
+        Linking C executable cmTC_c684c
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c684c.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Wextra -Wundef -Wshadow -Wcast-align  CMakeFiles/cmTC_c684c.dir/src.c.o -o cmTC_c684c 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-5OOEcf'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:26 (CHECK_CXX_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:71 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test CXX_FLAG_WCAST_QUAL"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-1jFJpf"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-1jFJpf"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Wundef -Wshadow -Wcast-align"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "CXX_FLAG_WCAST_QUAL"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-1jFJpf'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f44cb/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_f44cb.dir/build.make CMakeFiles/cmTC_f44cb.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-1jFJpf'
+        Building CXX object CMakeFiles/cmTC_f44cb.dir/src.cxx.o
+        /usr/bin/c++ -DCXX_FLAG_WCAST_QUAL  -Wall -Wextra -Wundef -Wshadow -Wcast-align  -std=c++20   -Wcast-qual -o CMakeFiles/cmTC_f44cb.dir/src.cxx.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-1jFJpf/src.cxx
+        Linking CXX executable cmTC_f44cb
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f44cb.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Wundef -Wshadow -Wcast-align  CMakeFiles/cmTC_f44cb.dir/src.cxx.o -o cmTC_f44cb 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-1jFJpf'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:72 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_WSTRICT_PROTOTYPES"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-LJRdMZ"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-LJRdMZ"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "C_FLAG_WSTRICT_PROTOTYPES"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-LJRdMZ'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_cb7ef/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_cb7ef.dir/build.make CMakeFiles/cmTC_cb7ef.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-LJRdMZ'
+        Building C object CMakeFiles/cmTC_cb7ef.dir/src.c.o
+        /usr/bin/cc -DC_FLAG_WSTRICT_PROTOTYPES  -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual    -Wstrict-prototypes -o CMakeFiles/cmTC_cb7ef.dir/src.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-LJRdMZ/src.c
+        Linking C executable cmTC_cb7ef
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_cb7ef.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual  CMakeFiles/cmTC_cb7ef.dir/src.c.o -o cmTC_cb7ef 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-LJRdMZ'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckLinkerFlag.cmake:37 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckLinkerFlag.cmake:44 (cmake_check_linker_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:42 (CHECK_LINKER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:79 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test LD_FLAG_Z_NOEXECSTACK"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-F1ka7z"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-F1ka7z"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual -Wstrict-prototypes"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "LD_FLAG_Z_NOEXECSTACK"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-F1ka7z'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_85461/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_85461.dir/build.make CMakeFiles/cmTC_85461.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-F1ka7z'
+        Building C object CMakeFiles/cmTC_85461.dir/src.c.o
+        /usr/bin/cc -DLD_FLAG_Z_NOEXECSTACK  -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual -Wstrict-prototypes  -o CMakeFiles/cmTC_85461.dir/src.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-F1ka7z/src.c
+        Linking C executable cmTC_85461
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_85461.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual -Wstrict-prototypes  "-z noexecstack" CMakeFiles/cmTC_85461.dir/src.c.o -o cmTC_85461 
+        /usr/bin/ld: warning: -z  noexecstack ignored
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-F1ka7z'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:81 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_QUNUSED_ARGUMENTS"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-xHmXmr"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-xHmXmr"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual -Wstrict-prototypes"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -z noexecstack"
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "C_FLAG_QUNUSED_ARGUMENTS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-xHmXmr'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2bcfd/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2bcfd.dir/build.make CMakeFiles/cmTC_2bcfd.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-xHmXmr'
+        Building C object CMakeFiles/cmTC_2bcfd.dir/src.c.o
+        /usr/bin/cc -DC_FLAG_QUNUSED_ARGUMENTS  -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual -Wstrict-prototypes    -Qunused-arguments -o CMakeFiles/cmTC_2bcfd.dir/src.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-xHmXmr/src.c
+        cc: error: unrecognized command-line option '-Qunused-arguments'
+        gmake[1]: *** [CMakeFiles/cmTC_2bcfd.dir/build.make:78: CMakeFiles/cmTC_2bcfd.dir/src.c.o] Error 1
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-xHmXmr'
+        gmake: *** [Makefile:127: cmTC_2bcfd/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:26 (CHECK_CXX_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:81 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test CXX_FLAG_QUNUSED_ARGUMENTS"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-Sy516L"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-Sy516L"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -z noexecstack"
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "CXX_FLAG_QUNUSED_ARGUMENTS"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-Sy516L'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ca201/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ca201.dir/build.make CMakeFiles/cmTC_ca201.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-Sy516L'
+        Building CXX object CMakeFiles/cmTC_ca201.dir/src.cxx.o
+        /usr/bin/c++ -DCXX_FLAG_QUNUSED_ARGUMENTS  -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual  -std=c++20   -Qunused-arguments -o CMakeFiles/cmTC_ca201.dir/src.cxx.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-Sy516L/src.cxx
+        c++: error: unrecognized command-line option '-Qunused-arguments'
+        gmake[1]: *** [CMakeFiles/cmTC_ca201.dir/build.make:78: CMakeFiles/cmTC_ca201.dir/src.cxx.o] Error 1
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-Sy516L'
+        gmake: *** [Makefile:127: cmTC_ca201/fast] Error 2
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCCompilerFlag.cmake:51 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:20 (CHECK_C_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:82 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test C_FLAG_WA_NOEXECSTACK"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-95dYB2"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-95dYB2"
+    cmakeVariables:
+      CMAKE_C_FLAGS: " -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual -Wstrict-prototypes"
+      CMAKE_C_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -z noexecstack"
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "C_FLAG_WA_NOEXECSTACK"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-95dYB2'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_30202/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_30202.dir/build.make CMakeFiles/cmTC_30202.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-95dYB2'
+        Building C object CMakeFiles/cmTC_30202.dir/src.c.o
+        /usr/bin/cc -DC_FLAG_WA_NOEXECSTACK  -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual -Wstrict-prototypes    -Wa,--noexecstack -o CMakeFiles/cmTC_30202.dir/src.c.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-95dYB2/src.c
+        Linking C executable cmTC_30202
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_30202.dir/link.txt --verbose=1
+        /usr/bin/cc  -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual -Wstrict-prototypes   -z noexecstack  CMakeFiles/cmTC_30202.dir/src.c.o -o cmTC_30202 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-95dYB2'
+        
+      exitCode: 0
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckSourceCompiles.cmake:101 (try_compile)"
+      - "/usr/share/cmake-3.28/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-3.28/Modules/CheckCXXCompilerFlag.cmake:34 (cmake_check_compiler_flag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:26 (CHECK_CXX_COMPILER_FLAG)"
+      - "build/_deps/zstd-src/build/cmake/CMakeModules/AddZstdCompilationFlags.cmake:82 (EnableCompilerFlag)"
+      - "build/_deps/zstd-src/build/cmake/CMakeLists.txt:71 (ADD_ZSTD_COMPILATION_FLAGS)"
+    checks:
+      - "Performing Test CXX_FLAG_WA_NOEXECSTACK"
+    directories:
+      source: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-mHH8sC"
+      binary: "/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-mHH8sC"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: " -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual"
+      CMAKE_CXX_FLAGS_DEBUG: "-g"
+      CMAKE_EXE_LINKER_FLAGS: " -z noexecstack"
+      CMAKE_MODULE_PATH: "/home/gkr/Orderbook/v2/build/_deps/zstd-src/build/cmake/CMakeModules"
+    buildResult:
+      variable: "CXX_FLAG_WA_NOEXECSTACK"
+      cached: true
+      stdout: |
+        Change Dir: '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-mHH8sC'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_24583/fast
+        /usr/bin/gmake  -f CMakeFiles/cmTC_24583.dir/build.make CMakeFiles/cmTC_24583.dir/build
+        gmake[1]: Entering directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-mHH8sC'
+        Building CXX object CMakeFiles/cmTC_24583.dir/src.cxx.o
+        /usr/bin/c++ -DCXX_FLAG_WA_NOEXECSTACK  -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual  -std=c++20   -Wa,--noexecstack -o CMakeFiles/cmTC_24583.dir/src.cxx.o -c /home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-mHH8sC/src.cxx
+        Linking CXX executable cmTC_24583
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_24583.dir/link.txt --verbose=1
+        /usr/bin/c++  -Wall -Wextra -Wundef -Wshadow -Wcast-align -Wcast-qual   -z noexecstack  CMakeFiles/cmTC_24583.dir/src.cxx.o -o cmTC_24583 
+        gmake[1]: Leaving directory '/home/gkr/Orderbook/v2/build/CMakeFiles/CMakeScratch/TryCompile-mHH8sC'
+        
+      exitCode: 0
+...
